@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Agha AI Studio – AI Developer & Automation Expert</title>
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@500;600;700;800&display=swap" rel="stylesheet" />
+    <!-- HTML2PDF Library for Direct PDF Download -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+    <!-- External CSS File -->
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+    <div class="bg-glow"></div>
+    <div class="bg-glow-2"></div>
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="#" class="logo">Agha AI Studio</a>
+            
+            <div class="nav-right-group">
+                <div class="nav-links">
+                    <a href="#work">Projects</a>
+                    <a href="#gallery">Screenshots</a>
+                    <a href="#cv">Resume / CV</a>
+                </div>
+
+                <!-- TOP CORNER DOWNLOAD BUTTON -->
+                <button class="btn-top-download" onclick="downloadDirectPDF()">
+                    <i class="fa-solid fa-file-pdf"></i> Download PDF
+                </button>
+
+                <a href="#contact" class="nav-cta">Let's Talk</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                
+                <!-- LEFT TEXT CONTENT -->
+                <div class="hero-text">
+                    <span class="badge">● AI Developer Portfolio</span>
+                    <h1>Building <span class="highlight">Intelligent</span> Web Solutions</h1>
+                    <div class="subtitle">Professional AI Developer & Automation Expert</div>
+                    <p>Hi, I'm <strong>Niamat Ullah Agha</strong>, a Full-Stack AI Developer & Automation Specialist. I build custom AI tools, intelligent web applications, and automated workflows that help businesses scale efficiently.</p>
+                    
+                    <div class="hero-actions">
+                        <a href="#work" class="btn-primary">View My Work <i class="fa-solid fa-arrow-right"></i></a>
+                        <button class="btn-secondary" onclick="openCVModal()"><i class="fa-solid fa-eye"></i> View Resume</button>
+                    </div>
+
+                    <!-- HERO STATS -->
+                    <div class="hero-stats">
+                        <div class="stat-item">
+                            <div class="stat-number">6+</div>
+                            <div class="stat-label">Years Experience</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number">25+</div>
+                            <div class="stat-label">Projects Completed</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number">15+</div>
+                            <div class="stat-label">Happy Clients</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number">10+</div>
+                            <div class="stat-label">AI Workflows</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- RIGHT HERO VISUAL -->
+                <div class="hero-visual">
+                    <div class="photo-glow"></div>
+                    <img src="https://i.postimg.cc/XvLZkh70/file-0000000065c4823095d6faa62097788d.png" alt="Niamat Ullah Agha - AI Developer" />
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- PROJECTS SECTION -->
+    <section class="section" id="work">
+        <div class="container">
+            <h2 class="section-title">Featured <span>Projects</span></h2>
+            
+            <div class="work-grid">
+                <!-- Project 1 -->
+                <div class="work-card">
+                    <span class="card-badge">Web Application</span>
+                    <h3>AI Website Analyzer</h3>
+                    <p>Comprehensive web analysis platform built with automated performance scoring, SEO audits, and auto-fix parameters.</p>
+                    <div class="links">
+                        <a href="https://aghaaistudio.github.io/agha-ai-website-analyzer/" target="_blank"><i class="fa-solid fa-globe"></i> Live Demo</a>
+                        <a href="https://github.com/aghaaistudio/agha-ai-website-analyzer" target="_blank"><i class="fa-brands fa-github"></i> GitHub Code</a>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="work-card">
+                    <span class="card-badge">Web Optimization</span>
+                    <h3>AI Website Fixer</h3>
+                    <p>Automated web fixing suite designed to audit, troubleshoot, and optimize code performance instantly.</p>
+                    <div class="links">
+                        <a href="https://aghaaistudio.github.io/ai-website-fixer/" target="_blank"><i class="fa-solid fa-globe"></i> Live Demo</a>
+                        <a href="https://github.com/aghaaistudio/ai-website-fixer" target="_blank"><i class="fa-brands fa-github"></i> GitHub Code</a>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="work-card">
+                    <span class="card-badge">AI Integration</span>
+                    <h3>AI Chatbot Builder</h3>
+                    <p>Interactive AI chatbot creation platform integrated directly with Google Gemini API for real-time automated workflows.</p>
+                    <div class="links">
+                        <a href="https://aghaaistudio.github.io/agha-ai-chatbot-builder/" target="_blank"><i class="fa-solid fa-globe"></i> Live Demo</a>
+                        <a href="https://github.com/aghaaistudio/agha-ai-chatbot-builder" target="_blank"><i class="fa-brands fa-github"></i> GitHub Code</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SCREENSHOTS SHOWCASE -->
+    <section class="section" id="gallery">
+        <div class="container">
+            <h2 class="section-title">UI & App <span>Screenshots Showcase</span></h2>
+            <p style="color: var(--text-secondary); margin-bottom: 20px;">Click on any screenshot to view full size:</p>
+
+            <!-- 1. MOBILE SCREENSHOTS (5 ITEMS) -->
+            <div class="section-subtitle"><i class="fa-solid fa-mobile-screen-button"></i> Mobile App Views (5 Screenshots)</div>
+            <div class="mobile-gallery-grid">
+                
+                <!-- Mobile 1 -->
+                <div class="mobile-item" onclick="openLightbox('https://i.postimg.cc/VLvss7D7/deepseek-20260807-b920a1.jpg')">
+                    <img src="https://i.postimg.cc/VLvss7D7/deepseek-20260807-b920a1.jpg" alt="Mobile App 1" />
+                    <div class="gallery-overlay">
+                        <i class="fa-solid fa-magnifying-glass-plus"></i>
+                        <span>Click to View Fullscreen</span>
+                    </div>
+                </div>
+
+                <!-- Mobile 2 -->
+                <div class="mobile-item" onclick="openLightbox('https://i.postimg.cc/fTKk2tkV/IMG-20260807-190743.jpg')">
+                    <img src="https://i.postimg.cc/fTKk2tkV/IMG-20260807-190743.jpg" alt="Mobile App 2" />
+                    <div class="gallery-overlay">
+                        <i class="fa-solid fa-magnifying-glass-plus"></i>
+                        <span>Click to View Fullscreen</span>
+                    </div>
+                </div>
+
+                <!-- Mobile 3 -->
+                <div class="mobile-item" onclick="openLightbox('https://i.postimg.cc/K88jdGgJ/Screenshot-20260806-183810.jpg')">
+                    <img src="https://i.postimg.cc/K88jdGgJ/Screenshot-20260806-183810.jpg" alt="Mobile App 3" />
+                    <div class="gallery-overlay">
+                        <i class="fa-solid fa-magnifying-glass-plus"></i>
+                        <span>Click to View Fullscreen</span>
+                    </div>
+                </div>
+
+                <!-- Mobile 4 -->
+                <div class="mobile-item" onclick="openLightbox('https://i.postimg.cc/HkvnmqwT/IMG-20260806-182855.jpg')">
+                    <img src="https://i.postimg.cc/HkvnmqwT/IMG-20260806-182855.jpg" alt="Mobile App 4" />
+                    <div class="gallery-overlay">
+                        <i class="fa-solid fa-magnifying-glass-plus"></i>
+                        <span>Click to View Fullscreen</span>
+                    </div>
+                </div>
+
+                <!-- Mobile 5 -->
+                <div class="mobile-item" onclick="openLightbox('https://i.postimg.cc/yNJd8Lj3/IMG-20260806-153629.jpg')">
+                    <img src="https://i.postimg.cc/yNJd8Lj3/IMG-20260806-153629.jpg" alt="Mobile App 5" />
+                    <div class="gallery-overlay">
+                        <i class="fa-solid fa-magnifying-glass-plus"></i>
+                        <span>Click to View Fullscreen</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 2. DESKTOP / COMPUTER SCREENSHOTS (4 ITEMS) -->
+            <div class="section-subtitle" style="margin-top: 40px;"><i class="fa-solid fa-desktop"></i> Desktop & Web Views (4 Screenshots)</div>
+            <div class="desktop-gallery-grid">
+                
+                <!-- Desktop 1 -->
+                <div class="desktop-item" onclick="openLightbox('https://i.postimg.cc/MHVGxXW3/file-000000005464820bbb5bede814e92417.png')">
+                    <img src="https://i.postimg.cc/MHVGxXW3/file-000000005464820bbb5bede814e92417.png" alt="Desktop Web View 1" />
+                    <div class="gallery-overlay">
+                        <i class="fa-solid fa-magnifying-glass-plus"></i>
+                        <span>Click to View Fullscreen</span>
+                    </div>
+                </div>
+
+                <!-- Desktop 2 -->
+                <div class="desktop-item" onclick="openLightbox('https://i.postimg.cc/FsXRpbZM/file-00000000a95c8211823a47b9bf428211.png')">
+                    <img src="https://i.postimg.cc/FsXRpbZM/file-00000000a95c8211823a47b9bf428211.png" alt="Desktop Web View 2" />
+                    <div class="gallery-overlay">
+                        <i class="fa-solid fa-magnifying-glass-plus"></i>
+                        <span>Click to View Fullscreen</span>
+                    </div>
+                </div>
+
+                <!-- Desktop 3 -->
+                <div class="desktop-item" onclick="openLightbox('https://i.postimg.cc/bvrNrmyv/file-0000000095e48207b2384d0ae682d261.png')">
+                    <img src="https://i.postimg.cc/bvrNrmyv/file-0000000095e48207b2384d0ae682d261.png" alt="Desktop Web View 3" />
+                    <div class="gallery-overlay">
+                        <i class="fa-solid fa-magnifying-glass-plus"></i>
+                        <span>Click to View Fullscreen</span>
+                    </div>
+                </div>
+
+                <!-- Desktop 4 -->
+                <div class="desktop-item" onclick="openLightbox('https://i.postimg.cc/qRCJXgCB/file-00000000528881fdb910b8f6c61c95a2.png')">
+                    <img src="https://i.postimg.cc/qRCJXgCB/file-00000000528881fdb910b8f6c61c95a2.png" alt="Desktop Web View 4" />
+                    <div class="gallery-overlay">
+                        <i class="fa-solid fa-magnifying-glass-plus"></i>
+                        <span>Click to View Fullscreen</span>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- FULLSCREEN LIGHTBOX POPUP -->
+    <div id="lightboxModal" class="lightbox-modal" onclick="closeLightbox()">
+        <span class="lightbox-close">&times;</span>
+        <img id="lightboxImg" class="lightbox-content" src="" alt="Fullscreen Screenshot" />
+    </div>
+
+    <!-- CV SECTION BOX -->
+    <section class="section" id="cv">
+        <div class="container">
+            <div class="cv-box">
+                <div class="cv-text">
+                    <h3>Curriculum Vitae (CV)</h3>
+                    <p style="color: var(--text-secondary);">Interactive executive resume showcasing AI development, web technologies, and experience.</p>
+                </div>
+                <div class="cv-btn-group">
+                    <button class="btn-primary" onclick="openCVModal()"><i class="fa-solid fa-eye"></i> View Full Resume / CV</button>
+                    <button class="btn-secondary" onclick="downloadDirectPDF()"><i class="fa-solid fa-download"></i> Download Direct PDF</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FULLSCREEN CV INTERACTIVE MODAL -->
+    <div id="cvModal" class="cv-modal">
+        <div class="cv-modal-content">
+            
+            <!-- TOP CONTROLS FOR MODAL -->
+            <div class="cv-top-controls">
+                <button class="cv-action-btn" onclick="downloadDirectPDF()">
+                    <i class="fa-solid fa-file-pdf"></i> Download PDF Document
+                </button>
+                <button class="cv-action-btn" style="background: rgba(255,255,255,0.1); color: #fff;" onclick="window.print()">
+                    <i class="fa-solid fa-print"></i> Print CV
+                </button>
+                <span class="cv-close-btn" onclick="closeCVModal()">&times;</span>
+            </div>
+
+            <!-- RESUME CONTENT -->
+            <div class="resume" id="resume">
+
+                <!-- ===== HEADER ===== -->
+                <div class="header-grid">
+                    <div class="photo-wrap">
+                        <img src="https://i.postimg.cc/RCTSnbhw/file-00000000d99c82118a03ef8bb29199ba.png" alt="Niamat Ullah Agha" />
+                    </div>
+                    <div class="title-block">
+                        <h1>Niamat Ullah Agha</h1>
+                        <div class="subhead">
+                            Senior AI Developer <span>&amp;</span> Automation Expert
+                        </div>
+                        <div class="summary-short">
+                            Architect of intelligent systems · 6+ years in AI automation, agentic workflows &amp; enterprise LLM integration.
+                        </div>
+                    </div>
+                </div>
+
+                <!-- ===== CONTACT ===== -->
+                <div class="contact-grid">
+                    <div class="contact-item"><i class="fas fa-phone-alt"></i> <a href="tel:+923100008262">03100008262</a></div>
+                    <div class="contact-item"><i class="fas fa-envelope"></i> <a href="mailto:aghaaistudio@gmail.com">aghaaistudio@gmail.com</a></div>
+                    <div class="contact-item"><i class="fas fa-map-pin"></i> Winder Balochistan</div>
+                    <div class="contact-item"><i class="fas fa-globe"></i> <a href="https://www.facebook.com/share/1F9ejNXrsh/" target="_blank">Facebook</a></div>
+                    <div class="contact-item"><i class="fab fa-linkedin-in"></i> <a href="https://www.linkedin.com/in/niamat-ullah-agha-652511295" target="_blank">Niamat Ullah Agha</a></div>
+                    <div class="contact-item"><i class="fab fa-instagram"></i> <a href="https://www.instagram.com/aghaaistudio" target="_blank">@aghaaistudio</a></div>
+                    <div class="contact-item"><i class="fab fa-github"></i> <a href="https://github.com/aghaaistudio" target="_blank">aghaaistudio</a></div>
+                </div>
+
+                <!-- ===== SUMMARY ===== -->
+                <section>
+                    <h2>Executive Summary</h2>
+                    <div class="exec-summary glass">
+                        <i class="fas fa-quote-left gold" style="margin-right: 10px; opacity: 0.6;"></i>
+                        AI leader with deep expertise in agentic automation, LLM orchestration, and full‑stack AI product engineering. 
+                        Founder of Agha AI Studio, dedicated to building cutting-edge AI SaaS applications, smart agents, and workflow 
+                        automations that drive business digital transformation.
+                    </div>
+                </section>
+
+                <div class="section-divider"></div>
+
+                <!-- ===== EXPERIENCE ===== -->
+                <section>
+                    <h2>Experience</h2>
+                    <div class="exp-item">
+                        <div class="exp-year">2021 – Present</div>
+                        <div class="exp-content">
+                            <div class="exp-title">Founder &amp; Lead AI Developer</div>
+                            <div class="exp-org">Agha AI Studio</div>
+                            <div class="exp-desc">Architecting custom AI Web Tools, LLM Agentic Pipelines, and automated business workflows. Developed AI Website Analyzer, AI Website Fixer, and AI Chatbot Builder. Integrated multi-agent architectures (GPT-4, Claude, DeepSeek, Gemini) and complex n8n/Make.com workflows.</div>
+                        </div>
+                    </div>
+                    <div class="exp-item">
+                        <div class="exp-year">2018 – 2021</div>
+                        <div class="exp-content">
+                            <div class="exp-title">Senior AI Automation Specialist</div>
+                            <div class="exp-org">AI Automation &amp; Development</div>
+                            <div class="exp-desc">Designed automated NLP and document processing engines, web scraper bots, and custom API connectors. Reduced manual operational processing by 75%+ through end-to-end intelligent automation solutions.</div>
+                        </div>
+                    </div>
+                </section>
+
+                <div class="section-divider"></div>
+
+                <!-- ===== PROJECTS ===== -->
+                <section>
+                    <h2>AI Projects</h2>
+                    <div class="project-grid">
+                        <a href="https://aghaaistudio.github.io/agha-ai-website-analyzer/" target="_blank" style="text-decoration: none;">
+                            <div class="project-card">
+                                <i class="fas fa-globe"></i><span>AI Website Analyzer</span>
+                            </div>
+                        </a>
+                        <a href="https://aghaaistudio.github.io/ai-website-fixer/" target="_blank" style="text-decoration: none;">
+                            <div class="project-card">
+                                <i class="fas fa-screwdriver-wrench"></i><span>AI Website Fixer</span>
+                            </div>
+                        </a>
+                        <a href="https://aghaaistudio.github.io/agha-ai-chatbot-builder/" target="_blank" style="text-decoration: none;">
+                            <div class="project-card">
+                                <i class="fas fa-comment-dots"></i><span>AI Business Chatbot</span>
+                            </div>
+                        </a>
+                        <div class="project-card"><i class="fas fa-robot"></i><span>AI DM Automation</span></div>
+                        <div class="project-card"><i class="fas fa-users"></i><span>AI Lead Generation</span></div>
+                        <div class="project-card"><i class="fas fa-microphone-alt"></i><span>AI Voice Agent</span></div>
+                        <d
