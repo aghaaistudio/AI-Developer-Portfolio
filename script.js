@@ -24,7 +24,7 @@ function closeCVModal() {
     document.body.style.overflow = 'auto';
 }
 
-// DIRECT PDF DOWNLOAD FUNCTION USING HTML2PDF
+// DIRECT DIRECT PDF DOWNLOAD FUNCTION USING HTML2PDF
 function downloadDirectPDF() {
     openCVModal();
     renderSkills();
